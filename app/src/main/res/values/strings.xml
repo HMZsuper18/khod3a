@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">خدعة</string>
+    <string name="tagline">سجل صوتك واسمعه أو اسمعه بالعكس</string>
+
+    <string name="record">سجّل</string>
+    <string name="stop_recording">وقف التسجيل</string>
+    <string name="listen">اسمع</string>
+    <string name="reverse">اسمع العكس</string>
+    <string name="record_icon_desc">تسجيل</string>
+    <string name="stop_icon_desc">وقف التسجيل</string>
+
+    <string name="status_idle">دوس على سجل</string>
+    <string name="status_recording">بنسجل اهو</string>
+    <string name="status_ready">التسجيل جاهز اسمعه أو اعكسه</string>
+    <string name="status_playing">بنسمعك اللي سجلته</string>
+    <string name="status_playing_reverse">بنسمعك التسجيل بالعكس</string>
+    <string name="status_no_recording">سجل صوتك الأول</string>
+
+    <string name="duration_label">المدة: %1$s</string>
+    <string name="permission_needed">التطبيق محتاج إذن المايك عشان يسجل</string>
+    <string name="recording_error">حصلت مشكلة في التسجيل… جرب تاني</string>
+    <string name="playback_error">حصلت مشكلة في التشغيل… جرب تاني</string>
+    <string name="record_first">سجل حاجة الأول وبعدين اسمعها</string>
+</resources>
