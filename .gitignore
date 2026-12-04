@@ -8,6 +8,9 @@
 .externalNativeBuild
 .cxx
 local.properties
+keystore.properties
+*.jks
+*.keystore
 app/build
 build
 .kotlin
